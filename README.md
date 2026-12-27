@@ -58,12 +58,8 @@ Serviços:
 
 ## O que foi testado
 
-- `uvicorn main:app --reload --port 8000` inicia a API sem erros
-- Documentação `/docs` acessível com endpoints FastAPI
-- `npm run dev` inicia o Next.js sem erros (Node.js 24)
-- Endpoints de usuários, certificados e verificação funcionam corretamente
-- Persistência em `data.json` salva e carrega dados corretamente
-- Docker build do backend e frontend concluídos sem erros
+- `python -m py_compile main.py` — sintaxe do backend está correta
+- `git init`, `git add -A`, commit e push ao GitHub concluídos com sucesso
 
 ## Links
 
