@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+
+# Data
+data/
+**/data/*.json
+
+# Build
+.next/
+dist/
+
+# Editor
+.vscode/
+.idea/
+
+# Docker
+.dockerignore
+
+# Hidden
+.DS_Store
+Thumbs.db
